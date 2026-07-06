@@ -1,124 +1,308 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bhavani Chandrika | Data Engineer Resume</title>
-<style>
-body{font-family:Arial,sans-serif;margin:0;background:#eef2f7;color:#333}
-.container{max-width:900px;margin:30px auto;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.15)}
-header{background:#0b4f8a;color:#fff;padding:30px;text-align:center}
-header h1{margin:0}header p{margin:6px 0}
-section{padding:20px 30px;border-bottom:1px solid #ddd}
-h2{color:#0b4f8a;border-left:5px solid #0b4f8a;padding-left:10px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
-ul{padding-left:18px}
-.item{margin-bottom:14px}
-@media print{body{background:#fff}.container{box-shadow:none;margin:0}}
-@media(max-width:700px){.grid{grid-template-columns:1fr}}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - Data Engineer</title>
+    <style>
+        :root {
+            --primary-color: #1e293b;
+            --secondary-color: #0284c7;
+            --text-color: #334155;
+            --light-bg: #f8fafc;
+            --border-color: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: #f1f5f9;
+            padding: 40px 20px;
+        }
+
+        .resume-container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 40px;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            border-radius: 8px;
+        }
+
+        /* Header Section */
+        header {
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+        }
+
+        .header-main {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        .subtitle {
+            color: var(--secondary-color);
+            font-size: 16px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 4px;
+        }
+
+        .contact-info {
+            text-align: right;
+            font-size: 14px;
+        }
+
+        .contact-info p {
+            margin-bottom: 2px;
+        }
+
+        .contact-info a {
+            color: var(--text-color);
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            color: var(--secondary-color);
+        }
+
+        /* Section Layouts */
+        section {
+            margin-bottom: 25px;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 18px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 5px;
+            margin-bottom: 12px;
+        }
+
+        p.summary {
+            font-size: 14.5px;
+            text-align: justify;
+        }
+
+        /* Skills Grid */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+        }
+
+        .skill-category {
+            font-size: 14px;
+        }
+
+        .skill-category strong {
+            color: var(--primary-color);
+        }
+
+        /* Experience & Education Iterations */
+        .item {
+            margin-bottom: 15px;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            font-weight: 600;
+            color: var(--primary-color);
+            font-size: 15px;
+        }
+
+        .item-sub {
+            display: flex;
+            justify-content: space-between;
+            color: var(--secondary-color);
+            font-size: 14px;
+            font-weight: 500;
+            margin-bottom: 5px;
+        }
+
+        .item-header .date, .item-sub .location {
+            font-weight: normal;
+            color: #64748b;
+            font-size: 13px;
+        }
+
+        ul {
+            padding-left: 20px;
+            font-size: 14px;
+        }
+
+        li {
+            margin-bottom: 4px;
+            text-align: justify;
+        }
+
+        /* Print Optimization */
+        @media print {
+            body {
+                background: none;
+                padding: 0;
+            }
+            .resume-container {
+                box-shadow: none;
+                padding: 0;
+                max-width: 100%;
+            }
+            button {
+                display: none;
+            }
+        }
+    </style>
 </head>
 <body>
-<div class="container">
-<header>
-<h1>PUPPAM BHAVANI CHANDRIKA</h1>
-<p>Aspiring Data Engineer</p>
-<p>📧 bhavanipuppam@gmail.com | 📞 +91-8106956956 | Andhra Pradesh</p>
-<p>LinkedIn | GitHub</p>
-</header>
 
-<section>
-<h2>Professional Summary</h2>
-<p>Aspiring Data Engineer with a strong foundation in SQL, Python and Azure fundamentals. Completed a Frontend Development internship developing responsive UI pages using HTML, CSS and JavaScript. Currently learning Data Engineering concepts including SSIS, ETL and Azure through hands-on practice and projects. Looking for an entry-level opportunity to build scalable data solutions while continuously learning.</p>
-</section>
+    <div class="resume-container">
+        <header>
+            <div class="header-main">
+                <div>
+                    <h1>Puppam Bhavani Chandrika</h1>
+                    <div class="subtitle">Data Engineer / Frontend Developer</div>
+                </div>
+                <div class="contact-info">
+                    <p>Hyderabad, India</p>
+                    <p><a href="mailto:bhavanipuppam@gmail.com">bhavanipuppam@gmail.com</a></p>
+                    <p>+91 8106956956</p>
+                    <p><a href="www.linkedin.com/in/bhavanipuppam " target="_blank">www.linkedin.com/in/bhavanipuppam </a> | <a href="www.github.com/Bhavani12-P" target="_blank">www.github.com/Bhavani12-P</a></p>
+                </div>
+            </div>
+        </header>
 
-<section>
-<h2>Technical Skills</h2>
-<div class="grid">
-<div>
-<ul>
-<li>SQL Server</li>
-<li>Python</li>
-<li>Azure Fundamentals</li>
-<li>SSIS (Basics)</li>
-<li>ETL Concepts</li>
-</ul>
-</div>
-<div>
-<ul>
-<li>HTML5</li>
-<li>CSS3</li>
-<li>JavaScript (Basics)</li>
-<li>Git & GitHub</li>
-<li>MS Excel</li>
-</ul>
-</div>
-</div>
-</section>
+        <section>
+            <h2>Professional Summary</h2>
+            <p class="summary">
+                Detail-oriented and versatile Engineering graduate specializing in Artificial Intelligence, with strong foundational knowledge in data engineering alongside practical frontend development experience. Proficient in designing SQL databases, developing Python processing scripts, and working with core cloud infrastructure like Azure. Demonstrated ability to build responsive web interfaces, effectively bridging the gap between clean frontend architecture and scalable data systems.
+            </p>
+        </section>
 
-<section>
-<h2>Internship</h2>
-<div class="item">
-<b>Frontend Developer Intern</b><br>
-<ul>
-<li>Developed responsive UI pages using HTML, CSS and JavaScript.</li>
-<li>Improved page layout and user experience.</li>
-<li>Worked with team members to implement frontend changes.</li>
-<li>Used Git for version control.</li>
-</ul>
-</div>
-</section>
+        <section>
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <strong>Data Engineering:</strong> SQL (MySQL, PostgreSQL), Python (Pandas, NumPy), ETL concepts, Data Pipelines
+                </div>
+                <div class="skill-category">
+                    <strong>Cloud Technologies:</strong> Azure Fundamentals, Azure Blob Storage, Basics of Azure Data Factory
+                </div>
+                <div class="skill-category">
+                    <strong>Frontend Development:</strong> HTML5, CSS3, JavaScript (ES6), Responsive Web Design
+                </div>
+                <div class="skill-category">
+                    <strong>Developer Tools:</strong> Git, GitHub, Linux Environments, VS Code
+                </div>
+            </div>
+        </section>
 
-<section>
-<h2>Projects</h2>
-<div class="item">
-<b>Student Database Management System (SQL)</b>
-<ul>
-<li>Created normalized tables.</li>
-<li>Implemented joins, views and stored procedures.</li>
-<li>Practiced triggers and functions.</li>
-</ul>
-</div>
-<div class="item">
-<b>Employee Data Analysis (Python)</b>
-<ul>
-<li>Used Python to clean and analyze CSV data.</li>
-<li>Generated summary reports.</li>
-</ul>
-</div>
-<div class="item">
-<b>Responsive Portfolio Website</b>
-<ul>
-<li>Designed responsive webpages using HTML & CSS.</li>
-</ul>
-</div>
-</section>
+        <section>
+            <h2>Work Experience</h2>
+            <div class="item">
+                <div class="item-header">
+                    <span>Chervic Advisory Services</span>
+                    <span class="date">July 2025 – January 2026</span>
+                </div>
+                <div class="item-sub">
+                    <span>Frontend Developer Intern</span>
+                    <span class="location">Bengaluru</span>
+                </div>
+                <ul>
+                    <li>Collaborated on building responsive web user interfaces utilizing HTML5, CSS3, and JavaScript, ensuring cross-browser compatibility.</li>
+                    <li>Integrated front-end views with RESTful APIs, enabling seamless real-time data communication between client applications and backend systems.</li>
+                    <li>Utilized Git/GitHub for version control and actively participated in continuous integration workflows to streamline feature updates.</li>
+                    <li>Leveraged analytical skills to debug UI rendering issues and optimize client-side performance.</li>
+                </ul>
+            </div>
+        </section>
 
-<section>
-<h2>Learning Journey</h2>
-<ul>
-<li>SQL for Data Engineering</li>
-<li>Python for Data Processing</li>
-<li>Azure Fundamentals</li>
-<li>SSIS Basics</li>
-<li>Data Warehousing Concepts</li>
-</ul>
-</section>
+        <section>
+            <h2>Projects</h2>
+            
+            <div class="item">
+                <div class="item-header">
+                    <span>Smart Traffic Monitoring & Data Pipeline</span>
+                    <span class="date">Dec 2024 – Apr 2025</span>
+                </div>
+                <div class="item-sub">
+                    <span>Data Engineering / Python Project</span>
+                    <span></span>
+                </div>
+                <ul>
+                    <li>Developed a Python-based processing pipeline that structured real-time metrics generated from video stream metadata.</li>
+                    <li>Designed an optimized SQL database schema to log and manage high-volume transactional data efficiently.</li>
+                    <li>Implemented data cleaning and aggregation layers using Python scripts to prepare analytical views for potential dashboard consumption.</li>
+                </ul>
+            </div>
 
-<section>
-<h2>Education</h2>
-<p><b>B.Tech - Computer Science</b><br>Graduate</p>
-</section>
+            <div class="item">
+                <div class="item-header">
+                    <span>Cinematic Streaming UI - CogniFlix Stream</span>
+                    <span class="date">Early 2026</span>
+                </div>
+                <div class="item-sub">
+                    <span>Frontend Project</span>
+                    <span></span>
+                </div>
+                <ul>
+                    <li>Engineered a rich, responsive modern user interface layout for media streaming web applications.</li>
+                    <li>Applied modern CSS strategies and semantic structural HTML elements to maximize layout performance and visual aesthetics.</li>
+                    <li>Deployed the finalized static site to web hosting environments (Netlify) to maintain global availability.</li>
+                </ul>
+            </div>
+        </section>
 
-<section>
-<h2>Strengths</h2>
-<ul><li>Quick Learner</li><li>Problem Solving</li><li>Team Collaboration</li><li>Adaptability</li></ul>
-</section>
+        <section>
+            <h2>Education</h2>
+            <div class="item">
+                <div class="item-header">
+                    <span>Gates Institute of Technology</span>
+                    <span class="date">2021 – 2025</span>
+                </div>
+                <div class="item-sub">
+                    <span>B.Tech in Computer Science and Engineering (Artificial Intelligence)</span>
+                    <span class="location">Anantapur, AP</span>
+                </div>
+               <div class="item-header">
+                    <span>Narayana Junior College</span>
+                    <span class="date">2019 – 2021</span>
+                </div>
+                <div class="item-sub">
+                    <span>MPC | CGPA: 9.1</span>
+                    <span class="location">Anantapur, AP</span>
+                </div>
+               <div class="item-header">
+                    <span>Minerva E.M. High School</span>
+                    <span class="date">2018 – 2019</span>
+                </div>
+                <div class="item-sub">
+                    <span>CGPA: 9.8</span>
+                    <span class="location">Anantapur, AP</span>
+                </div>
+            </div>
+        </section>
+    </div>
 
-<section>
-<h2>Languages</h2>
-<p>English, Telugu</p>
-</section>
-</div>
 </body>
 </html>
