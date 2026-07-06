@@ -44,9 +44,10 @@
         }
 
         .header-main {
-            display: flex;
-            justify-content: space-between;
+            display: grid;
+            grid-template-columns: 1fr auto;
             align-items: flex-start;
+            gap: 20px;
         }
 
         h1 {
@@ -54,6 +55,7 @@
             font-size: 28px;
             font-weight: 700;
             letter-spacing: -0.5px;
+            white-space: nowrap;
         }
 
         .subtitle {
@@ -67,7 +69,8 @@
 
         .contact-info {
             text-align: right;
-            font-size: 14px;
+            font-size: 13.5px;
+            max-width: 320px;
         }
 
         .contact-info p {
@@ -187,7 +190,10 @@
                     <p>Hyderabad, India</p>
                     <p><a href="mailto:bhavanipuppam@gmail.com">bhavanipuppam@gmail.com</a></p>
                     <p>+91 8106956956</p>
-                    <p><a href="www.linkedin.com/in/bhavanipuppam " target="_blank">www.linkedin.com/in/bhavanipuppam </a> | <a href="github.com/Bhavani12-P" target="_blank">www.github.com/Bhavani12-P</a></p>
+                    <p>
+                        <a href="https://www.linkedin.com/in/bhavanipuppam" target="_blank">linkedin.com/in/bhavanipuppam</a> | 
+                        <a href="https://github.com/Bhavani12-P" target="_blank">github.com/Bhavani12-P</a>
+                    </p>
                 </div>
             </div>
         </header>
@@ -284,7 +290,8 @@
                     <span>B.Tech in Computer Science and Engineering (Artificial Intelligence)</span>
                     <span class="location">Anantapur, AP</span>
                 </div>
-               <div class="item-header">
+                
+                <div class="item-header" style="margin-top: 12px;">
                     <span>Narayana Junior College</span>
                     <span class="date">2019 – 2021</span>
                 </div>
@@ -292,7 +299,8 @@
                     <span>MPC | CGPA: 9.1</span>
                     <span class="location">Anantapur, AP</span>
                 </div>
-               <div class="item-header">
+                
+                <div class="item-header" style="margin-top: 12px;">
                     <span>Minerva E.M. High School</span>
                     <span class="date">2018 – 2019</span>
                 </div>
